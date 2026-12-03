@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-03T12:03:52.106Z",
+      "actor": "admin",
+      "action": "keys generated",
+      "detail": "1x normal No Label"
+    },
+    {
       "ts": "2026-12-03T12:03:37.051Z",
       "actor": "admin",
       "action": "login",
