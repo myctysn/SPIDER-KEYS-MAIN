@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-05T07:35:20.300Z",
+      "actor": "admin",
+      "action": "login",
+      "detail": "152.58.34.236"
+    },
+    {
       "ts": "2026-12-04T02:12:33.877Z",
       "actor": "admin",
       "action": "login",
