@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-07T04:56:39.736Z",
+      "actor": "admin",
+      "action": "key deleted",
+      "detail": "SPIDER-MM-4WM9S-MRFKP"
+    },
+    {
       "ts": "2026-12-07T04:47:42.652Z",
       "actor": "admin",
       "action": "keys generated",
