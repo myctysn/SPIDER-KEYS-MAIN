@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-07T04:56:46.137Z",
+      "actor": "admin",
+      "action": "key deleted",
+      "detail": "SPIDER-N-CWFBP-L6JF6"
+    },
+    {
       "ts": "2026-12-07T04:56:42.678Z",
       "actor": "admin",
       "action": "key deleted",
